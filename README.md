@@ -86,5 +86,5 @@ formalises one structural lemma used in the obstruction analysis.
 - Lean: `leanprover/lean4:v4.36.0`
 - Mathlib: tag `v4.36.0` (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`)
 
-The `lake-manifest.json` is not committed (it contained a machine-local path during
-development); `lake update` regenerates it from the pinned tags above.
+`lake-manifest.json` is committed and pins Mathlib to that exact commit plus each
+of its dependencies to the matching revisions, so the build is fully reproducible.

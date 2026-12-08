@@ -1,6 +1,5 @@
 # Lean / Lake build artefacts
 /.lake/
-lake-manifest.json
 
 # Editor
 *.swp
