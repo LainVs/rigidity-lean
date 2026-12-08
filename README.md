@@ -9,6 +9,19 @@ Mathlib), so the one genuinely algebraic step of its `γ`–`θ` classification 
 stated there but never formalised. This project fills that gap, in a separate
 repository so the main one keeps its no-dependency property.
 
+## Provenance — a known theorem, not our discovery
+
+The rigidity statement below is **not a new result.** It is the local-parameter
+rigidity argument appearing in Petro–Phillips
+([arXiv:2502.17845](https://arxiv.org/abs/2502.17845)) and in the 243-vertex
+counterexample paper of Adamczewski–Klostermeyer and the Petro–Phillips group
+([arXiv:2609.11500](https://arxiv.org/abs/2609.11500)). The mathematics is
+theirs.
+
+**Our contribution here is purely the formalisation**: a machine-checked Lean 4 +
+Mathlib proof that the three hypotheses force `λ = 1, μ = 2`, with no `sorry` and
+only the standard axioms. It carries no original mathematical claim.
+
 ## The theorem
 
 Let `H = Cay(G, S)` be the Cayley graph of a finite abelian group `G` with
